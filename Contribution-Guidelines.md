@@ -72,7 +72,7 @@ To avoid multiple pull requests resolving the same issue, make sure that you are
 
 #### Prerequisites
 
-- [Node.js 20](https://nodejs.org/)
+- [Node.js 24](https://nodejs.org/)
 - [VS Code](https://code.visualstudio.com/) (optional, but strongly recommended)
 
 > [!TIP]
